@@ -26,7 +26,6 @@ Prior to Temple University, I worked as a teacher in Jammu and Kashmir, India, a
 <li><i class="bi bi-megaphone"></i> Public Opinion</li>
 <li><i class="bi bi-shield-check"></i> Democratic Accountability</li>
 <li><i class="bi bi-chat-square-text"></i> Political Communication</li>
-<li><i class="bi bi-bank"></i> Public Policy</li>
 <li><i class="bi bi-globe-asia-australia"></i> South Asia Studies</li>
 </ul>
 

@@ -3,7 +3,7 @@ title: "Working Papers"
 page-layout: article
 ---
 
-My research examines whether, and how, voters recognize democratic backsliding — and how media coverage shapes that recognition. Abstracts are collapsed by default; click a title to expand.
+My research examines whether, and how, voters recognize democratic backsliding — and how media coverage shapes that recognition. 
 
 ::: {.paper}
 <p class="paper-title">"Why Voters Fail as a Safeguard: Selective Processing of Evidence of Democratic Backsliding in India"</p>

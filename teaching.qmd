@@ -52,7 +52,7 @@ page-layout: article
 <p class="course-desc">An introduction to the study of comparative politics — the domestic politics of countries around the world. Rather than being organized around specific countries, the course covers the major concepts, ideas, and theories used in comparative politics, including the formation of states, democratization, authoritarianism, political institutions, identity, and economic development, along with contemporary issues such as democratic backsliding, populism, and income inequality.</p>
 :::
 :::
-
+## Teaching Evaluation
 <div class="stat-row">
 <div class="stat-card"><div class="stat-num">4.7–5.0</div><div class="stat-label">Range of average scores on every core item, both Fall 2025 IH II sections</div></div>
 <div class="stat-card"><div class="stat-num">53%</div><div class="stat-label">Average response rate, in-person sections, vs. 38% university-wide</div></div>
