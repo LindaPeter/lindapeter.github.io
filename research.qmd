@@ -64,6 +64,5 @@ Are voters willing to compromise on democratic standards when doing so targets o
 
 <br>
 
-::: {.callout-note appearance="minimal"}
-**A note on plots:** this page is set up to host interactive figures alongside future papers — the dashboard above is the first. Additional results plots can be dropped in as embedded images, `iframe`s, or R/Python-generated Quarto figures as they're ready.
+::: 
 :::

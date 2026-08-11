@@ -3,21 +3,6 @@ title: "Teaching"
 page-layout: article
 ---
 
-<div class="stat-row">
-<div class="stat-card"><div class="stat-num">4.7–5.0</div><div class="stat-label">Range of average scores on every core item, both Fall 2025 IH II sections</div></div>
-<div class="stat-card"><div class="stat-num">53%</div><div class="stat-label">Average response rate, in-person sections, vs. 38% university-wide</div></div>
-<div class="stat-card"><div class="stat-num">32</div><div class="stat-label">Students responded across the two Fall 2025 IH II sections</div></div>
-</div>
-
-<blockquote class="eval-quote">
-"I came away very impressed and inspired by her approach to teaching."
-<footer>Hippolyte Milet-Likhachev, peer classroom observation, Nov. 12, 2025</footer>
-</blockquote>
-
-<a class="eval-cta" href="files/Belinda_Peter_Teaching_Record.pdf" target="_blank" rel="noopener">
-<i class="bi bi-file-earmark-text"></i> View full teaching record (evaluations &amp; peer observation) →
-</a>
-
 ::: {.teach-group}
 ## Courses Taught as Instructor of Record
 
@@ -67,3 +52,18 @@ page-layout: article
 <p class="course-desc">An introduction to the study of comparative politics — the domestic politics of countries around the world. Rather than being organized around specific countries, the course covers the major concepts, ideas, and theories used in comparative politics, including the formation of states, democratization, authoritarianism, political institutions, identity, and economic development, along with contemporary issues such as democratic backsliding, populism, and income inequality.</p>
 :::
 :::
+
+<div class="stat-row">
+<div class="stat-card"><div class="stat-num">4.7–5.0</div><div class="stat-label">Range of average scores on every core item, both Fall 2025 IH II sections</div></div>
+<div class="stat-card"><div class="stat-num">53%</div><div class="stat-label">Average response rate, in-person sections, vs. 38% university-wide</div></div>
+<div class="stat-card"><div class="stat-num">32</div><div class="stat-label">Students responded across the two Fall 2025 IH II sections</div></div>
+</div>
+
+<blockquote class="eval-quote">
+"I came away very impressed and inspired by her approach to teaching."
+<footer>Hippolyte Milet-Likhachev, peer classroom observation, Nov. 12, 2025</footer>
+</blockquote>
+
+<a class="eval-cta" href="files/Belinda_Peter_Teaching_Record.pdf" target="_blank" rel="noopener">
+<i class="bi bi-file-earmark-text"></i> View full teaching record (evaluations &amp; peer observation) →
+</a>
