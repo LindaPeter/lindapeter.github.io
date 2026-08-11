@@ -1,0 +1,76 @@
+---
+title: ""
+page-layout: article
+---
+
+::: {.home-hero}
+<img src="files/headshot.jpg" class="headshot" alt="Portrait of Belinda Peter">
+
+::: {.bio}
+# Belinda Peter
+<div class="subtitle">PhD Candidate · Department of Political Science · Temple University</div>
+
+I am a PhD candidate in the Department of Political Science at Temple University, a comparativist whose research focuses on India. My research interest lies at the intersection of political communication and political behavior. My work examines a central question arising from the current era of democratic backsliding: **do voters recognize democratic backsliding as a threat, understand its consequences, and act to hold politicians accountable?**
+
+I approach this question by examining the full chain through which democratic backsliding becomes, or fails to become, politically consequential. I use survey experiments and causal inference to understand how voters respond when they encounter information about departures from democratic norms. I also analyze media environments using large language models (LLMs) and machine learning to examine how information about democratic backsliding is communicated to the public, particularly whether procedural and technical reporting obscures political responsibility and fails to convey the urgency of democratic erosion. Together, these approaches allow me to examine how democratic backsliding is communicated, how voters interpret it, and whether that understanding translates into political accountability.
+
+Prior to Temple University, I worked as a teacher in Jammu and Kashmir, India, and taught as adjunct faculty at Stella Maris College, Chennai, India.
+
+📧 [belinda.peter@gmail.com](mailto:belinda.peter@gmail.com) · 📍 Philadelphia, PA
+:::
+:::
+
+## Research Interests
+
+<ul class="tag-row">
+<li><i class="bi bi-megaphone"></i> Public Opinion</li>
+<li><i class="bi bi-shield-check"></i> Democratic Accountability</li>
+<li><i class="bi bi-chat-square-text"></i> Political Communication</li>
+<li><i class="bi bi-bank"></i> Public Policy</li>
+<li><i class="bi bi-globe-asia-australia"></i> South Asia Studies</li>
+</ul>
+
+## Education
+
+<ul class="edu-list">
+<li>
+<i class="bi bi-mortarboard-fill"></i>
+<span>
+<span class="edu-degree">Ph.D. in Political Science</span>
+<span class="edu-place">Temple University, College of Liberal Arts — Philadelphia, PA · Fields: Comparative Politics, American Politics</span>
+</span>
+<span class="edu-year">Expected 2027</span>
+</li>
+<li>
+<i class="bi bi-mortarboard-fill"></i>
+<span>
+<span class="edu-degree">M.A. in Political Science</span>
+<span class="edu-place">Temple University, College of Liberal Arts — Philadelphia, PA</span>
+</span>
+<span class="edu-year">2025</span>
+</li>
+<li>
+<i class="bi bi-mortarboard-fill"></i>
+<span>
+<span class="edu-degree">M.A. in International Peace and Conflict Resolution</span>
+<span class="edu-place">American University, School of International Service — Washington, DC</span>
+</span>
+<span class="edu-year">2018</span>
+</li>
+<li>
+<i class="bi bi-mortarboard-fill"></i>
+<span>
+<span class="edu-degree">M.A. in International Studies</span>
+<span class="edu-place">University of Madras, Stella Maris College — Chennai, India</span>
+</span>
+<span class="edu-year">2011</span>
+</li>
+<li>
+<i class="bi bi-mortarboard-fill"></i>
+<span>
+<span class="edu-degree">B.S. in Physics</span>
+<span class="edu-place">University of Madras, Stella Maris College — Chennai, India</span>
+</span>
+<span class="edu-year">2008</span>
+</li>
+</ul>

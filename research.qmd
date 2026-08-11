@@ -1,0 +1,69 @@
+---
+title: "Working Papers"
+page-layout: article
+---
+
+My research examines whether, and how, voters recognize democratic backsliding — and how media coverage shapes that recognition. Abstracts are collapsed by default; click a title to expand.
+
+::: {.paper}
+<p class="paper-title">"Why Voters Fail as a Safeguard: Selective Processing of Evidence of Democratic Backsliding in India"</p>
+<p class="paper-meta"><span class="status">Under review</span> Political Behavior</p>
+<details class="abstract">
+<summary>Abstract</summary>
+<div class="abstract-text">
+Do voters know when to use their vote to protect democracy? Existing explanations for voters' failure to sanction democratic backsliding emphasize weak commitment to democratic norms or willingness to trade democracy for other priorities. This paper asks a prior question: are voters aware of democratic backsliding? Findings from two pre-registered survey experiments in India, where democratic backsliding is occurring, suggest a recognition problem for democratic accountability. I employ a treatment modeled after commonly occurring news coverage of democracy rankings to test whether voters can register the impact of democratic backsliding. I find that when Indian voters are exposed to non-partisan evidence of democratic backsliding there is minimal belief updating. In Study 1, post-treatment democracy ratings declined by 1.9% of the scale, while in Study 2 the decline was smaller at 0.7%. More importantly, these effects were markedly weaker among incumbent supporters, who need to overcome motivated biases to sanction undemocratic leaders. Opposition-aligned voters showed sharper declines (0.29–0.31 points in Study 1; 0.16–0.17 in Study 2), whereas incumbent supporters exhibited much smaller shifts (0.09–0.11 in Study 1; near zero in Study 2). The limited belief updating suggests that while voters can be nudged toward recognizing democratic erosion, these changes may be insufficient to counter democratic backsliding, particularly because of the muted response among incumbent supporters. This study shows that recognizing democratic backsliding is the first obstacle voters must overcome before making vote choices that sanction undemocratic leaders.
+</div>
+</details>
+:::
+
+::: {.paper}
+<p class="paper-title">"Are Hindu Nationalist Voters Actually Hindu Nationalists?"</p>
+<p class="paper-meta">Co-authored with Dr. Adam Ziegfeld</p>
+<details class="abstract">
+<summary>Abstract</summary>
+<div class="abstract-text">
+Are people who vote for religious nationalist parties actually religious nationalists? Focusing on the case of India and the Hindu nationalist Bharatiya Janata Party (BJP), we ask whether supporters of the BJP are, in fact, attracted by Hindu nationalist appeals. We answer this question through two conjoint experiments conducted in two separate online surveys with Indian respondents, asking respondents to choose between two hypothetical candidates that vary in their sympathy or hostility to Hindu nationalism. Both surveys reveal noticeable differences between BJP and non-BJP supporters in the extent to which Hindu nationalist appeals increase or decrease their likelihood of choosing a candidate. However, we find only weak evidence that this gap is because BJP voters actively prefer Hindu nationalist appeals. In our first survey, we find that BJP voters somewhat dislike Hindu nationalist appeals relative to secular appeals. The second survey, which intentionally included attributes indicating stronger (weaker) statements in opposition to (in favor of) Hindu nationalism, finds that BJP supporters responded somewhat positively to Hindu nationalist statements. In sum, we find surprisingly weak evidence that BJP supporters are attracted to the BJP because of Hindu nationalism.
+</div>
+</details>
+:::
+
+::: {.paper}
+<p class="paper-title">"Headlines Without Hindsight: Media's Failure to Explain Democratic Decline"</p>
+<details class="abstract">
+<summary>Abstract</summary>
+<div class="abstract-text">
+How do voters learn about democratic backsliding? This study investigates how traditional media communicates threats to democracy, and is an attempt to understand whether there is a gap in the public's understanding of democratic erosion. I conduct a content analysis of newspaper coverage of three instances of backsliding in India from 2014 to 2024, categorized as attacks on horizontal (institutional) constraints. I use an LLM to extract relevant information and score articles along four dimensions: factual reporting, analytical depth, political rhetoric, and democratic threat presented. The results suggest that media coverage of democratic backsliding often lacks analytic depth, potentially leaving the public underinformed about the stakes of democratic decline. I then conduct a similar analysis of coverage of other flagship government issues to assess whether it differs from coverage of democratic backsliding. By exposing how media coverage often reports democratic backsliding without highlighting its more long-term consequences, this study reveals a crucial weakness in political communication that may undermine the public's ability to recognize and resist democratic backsliding. As a next step, I will also compare these scores to media coverage of non-democratic policy issues to identify systematic differences.
+</div>
+</details>
+<a class="dashboard-link" href="https://belindapeter.shinyapps.io/dashboard/" target="_blank" rel="noopener">
+<i class="bi bi-bar-chart-line"></i> View the interactive dashboard →
+</a>
+:::
+
+::: {.paper}
+<p class="paper-title">"When Is Democratic Backsliding Recognized? The Role of Visibility and Salience"</p>
+<p class="paper-meta"><span class="status">In progress</span> In-person replication survey to be completed Fall 2026</p>
+<details class="abstract">
+<summary>Abstract</summary>
+<div class="abstract-text">
+Does the visibility and salience of an event increase the likelihood that people understand events to be democratic backsliding? This project compares three cases that vary in visibility and political salience: reforms to judicial appointments under the National Judicial Appointments Commission, the disqualification of opposition leader Rahul Gandhi from Parliament, and the Special Intensive Revision of electoral rolls. By comparing highly visible political conflicts with more subtle institutional reforms, I examine which forms of democratic erosion citizens recognize most readily, and whether additional information improves democratic accountability.
+</div>
+</details>
+:::
+
+::: {.paper}
+<p class="paper-title">"When Are Voters Willing to Lower the Bar? Majoritarianism and Democratic Erosion"</p>
+<p class="paper-meta">With Dr. Matt Graham</p>
+<details class="abstract">
+<summary>Abstract</summary>
+<div class="abstract-text">
+Are voters willing to compromise on democratic standards when doing so targets out-group voters? This project examines whether majoritarian voters are willing to support electoral reforms when those reforms are framed as targeting Muslim voters. Using a conjoint experiment, I focus on the Special Intensive Revision (SIR) of electoral rolls, a process of reviewing and updating voter lists that can require voters to provide documentation to establish their eligibility to vote. While SIR can be presented as a routine effort to maintain accurate electoral rolls, documentation requirements can also create barriers to voting and potentially exclude marginalized groups from the electoral process. Specifically, I ask whether majoritarian voters become more willing to support restrictive electoral reforms when they believe those reforms will disadvantage Muslim voters. This allows me to examine whether support for democratic norms is conditional on who stands to benefit or lose from their erosion.
+</div>
+</details>
+:::
+
+<br>
+
+::: {.callout-note appearance="minimal"}
+**A note on plots:** this page is set up to host interactive figures alongside future papers — the dashboard above is the first. Additional results plots can be dropped in as embedded images, `iframe`s, or R/Python-generated Quarto figures as they're ready.
+:::

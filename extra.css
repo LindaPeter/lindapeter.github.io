@@ -1,0 +1,305 @@
+/* ---------- Home: headshot + bio ---------- */
+
+.home-hero {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 2.75rem;
+  align-items: start;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.home-hero img.headshot {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 1px 2px rgba(24, 36, 48, 0.08), 0 8px 24px rgba(24, 36, 48, 0.10);
+}
+
+.home-hero .bio h1 {
+  margin-top: 0;
+  font-size: 2.1rem;
+}
+
+.home-hero .bio .subtitle {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.85rem;
+  letter-spacing: 0.03em;
+  color: #1F5D50;
+  text-transform: uppercase;
+  margin-bottom: 0.9rem;
+}
+
+@media (max-width: 720px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+  }
+  .home-hero img.headshot {
+    width: 180px;
+    margin: 0 auto;
+  }
+  .home-hero .bio {
+    text-align: left;
+  }
+}
+
+/* ---------- Interest / education chips ---------- */
+
+.tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1.1rem 0 0.4rem;
+  padding: 0;
+  list-style: none;
+}
+
+.tag-row li {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  background: #FFFFFF;
+  border: 1px solid #DAD8D0;
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem 0.4rem 0.7rem;
+  font-size: 0.88rem;
+}
+
+.tag-row li i {
+  color: #1F5D50;
+  font-size: 0.95rem;
+}
+
+.edu-list {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  border-top: 1px solid #DAD8D0;
+}
+
+.edu-list li {
+  display: grid;
+  grid-template-columns: 1.6rem 1fr auto;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid #DAD8D0;
+}
+
+.edu-list li i {
+  color: #C97A2B;
+  font-size: 1.05rem;
+  transform: translateY(1px);
+}
+
+.edu-list .edu-degree {
+  font-weight: 600;
+}
+
+.edu-list .edu-place {
+  display: block;
+  font-size: 0.9rem;
+  color: #555;
+  font-weight: 400;
+}
+
+.edu-list .edu-year {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.82rem;
+  color: #6b6b6b;
+  white-space: nowrap;
+}
+
+/* ---------- Research: working papers ---------- */
+
+.paper {
+  border-top: 1px solid #DAD8D0;
+  padding: 1.5rem 0;
+}
+
+.paper:last-child {
+  border-bottom: 1px solid #DAD8D0;
+}
+
+.paper .paper-title {
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 500;
+  font-size: 1.15rem;
+  margin: 0 0 0.3rem;
+}
+
+.paper .paper-meta {
+  font-size: 0.88rem;
+  color: #555;
+  margin-bottom: 0.65rem;
+}
+
+.paper .paper-meta .status {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #C97A2B;
+  border: 1px solid #C97A2B;
+  border-radius: 3px;
+  padding: 0.1rem 0.4rem;
+  margin-right: 0.5rem;
+}
+
+details.abstract {
+  margin-top: 0.4rem;
+}
+
+details.abstract summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #1F5D50;
+  list-style: none;
+}
+
+details.abstract summary::-webkit-details-marker { display: none; }
+
+details.abstract summary::before {
+  content: "▸ ";
+  font-size: 0.75rem;
+}
+
+details.abstract[open] summary::before {
+  content: "▾ ";
+}
+
+details.abstract .abstract-text {
+  margin-top: 0.6rem;
+  padding-left: 0.85rem;
+  border-left: 2px solid #DAD8D0;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #333;
+}
+
+.paper .dashboard-link {
+  display: inline-block;
+  margin-top: 0.6rem;
+  font-size: 0.88rem;
+}
+
+/* ---------- Teaching page ---------- */
+
+.teach-group h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2.25rem;
+}
+
+.teach-group h3 i {
+  color: #1F5D50;
+}
+
+.course {
+  border-top: 1px solid #DAD8D0;
+  padding: 1.15rem 0;
+}
+
+.course:last-child {
+  border-bottom: 1px solid #DAD8D0;
+}
+
+.course .course-title {
+  font-weight: 600;
+  font-size: 1.02rem;
+  margin: 0 0 0.15rem;
+}
+
+.course .course-meta {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.78rem;
+  color: #6b6b6b;
+  margin-bottom: 0.5rem;
+}
+
+.course .course-desc {
+  font-size: 0.94rem;
+  line-height: 1.6;
+  color: #333;
+  margin: 0;
+}
+
+/* Stat callouts, echoing the index-card device Belinda uses in class */
+.stat-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  margin: 1.5rem 0 2.25rem;
+}
+
+.stat-card {
+  background: #FFFFFF;
+  border: 1px solid #DAD8D0;
+  border-top: 3px solid #1F5D50;
+  border-radius: 3px;
+  padding: 1rem 1.1rem;
+}
+
+.stat-card .stat-num {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.9rem;
+  font-weight: 600;
+  color: #182430;
+  line-height: 1;
+}
+
+.stat-card .stat-label {
+  font-size: 0.82rem;
+  color: #555;
+  margin-top: 0.35rem;
+}
+
+@media (max-width: 720px) {
+  .stat-row { grid-template-columns: 1fr; }
+}
+
+blockquote.eval-quote {
+  border: none;
+  border-left: 2px solid #C97A2B;
+  padding-left: 1rem;
+  margin: 1.4rem 0;
+  font-style: italic;
+  color: #333;
+}
+
+blockquote.eval-quote footer {
+  font-style: normal;
+  font-size: 0.82rem;
+  color: #6b6b6b;
+  margin-top: 0.3rem;
+}
+
+.eval-cta {
+  display: inline-block;
+  margin-top: 0.5rem;
+  padding: 0.55rem 1.1rem;
+  background: #182430;
+  color: #F5F5F1 !important;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  text-decoration: none !important;
+}
+
+.eval-cta:hover {
+  background: #1F5D50;
+}
+
+/* Neutralize Quarto's default blue callout to match the palette */
+div.callout.callout-style-default {
+  border-left-color: #1F5D50 !important;
+}
+div.callout.callout-note.callout-style-default {
+  border-left-color: #1F5D50 !important;
+}
+div.callout-note .callout-icon::before {
+  background-image: none !important;
+}
+.callout {
+  background-color: #FFFFFF !important;
+}

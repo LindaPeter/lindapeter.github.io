@@ -1,0 +1,69 @@
+---
+title: "Teaching"
+page-layout: article
+---
+
+<div class="stat-row">
+<div class="stat-card"><div class="stat-num">4.7–5.0</div><div class="stat-label">Range of average scores on every core item, both Fall 2025 IH II sections</div></div>
+<div class="stat-card"><div class="stat-num">53%</div><div class="stat-label">Average response rate, in-person sections, vs. 38% university-wide</div></div>
+<div class="stat-card"><div class="stat-num">32</div><div class="stat-label">Students responded across the two Fall 2025 IH II sections</div></div>
+</div>
+
+<blockquote class="eval-quote">
+"I came away very impressed and inspired by her approach to teaching."
+<footer>Hippolyte Milet-Likhachev, peer classroom observation, Nov. 12, 2025</footer>
+</blockquote>
+
+<a class="eval-cta" href="files/Belinda_Peter_Teaching_Record.pdf" target="_blank" rel="noopener">
+<i class="bi bi-file-earmark-text"></i> View full teaching record (evaluations &amp; peer observation) →
+</a>
+
+::: {.teach-group}
+## Courses Taught as Instructor of Record
+
+::: {.course}
+<p class="course-title">"Research Methods: Thinking Like a Political Scientist"</p>
+<p class="course-meta">Spring 2027 (upcoming) · Temple University</p>
+<p class="course-desc">This course introduces students to the fundamental concepts that underlie the evaluation of empirical evidence. The focus is on the design of research, rather than the analysis of data. Major themes include measurement, causality, uncertainty, the scientific method, and the methodological debates that animate political science research.</p>
+:::
+
+::: {.course}
+<p class="course-title">"The American Political System"</p>
+<p class="course-meta">Summer 2026 · Temple University</p>
+<p class="course-desc">This required course is an introduction to the foundations and workings of the American political system, focused on the institutions and activities of the national government. Assignments and lectures are designed to build students' ability to think critically about politics, political choices, and political institutions. The course covers four main topics: the foundations of American politics, civil liberties and civil rights, American political institutions, and citizen participation in the political process.</p>
+:::
+
+::: {.course}
+<p class="course-title">"Intellectual Heritage"</p>
+<p class="course-meta">Fall 2025 · Temple University</p>
+<p class="course-desc">Intellectual Heritage (IH) is the pair of core humanities courses all Temple undergraduates take. The curriculum introduces students to intellectually and artistically influential works, both ancient and modern, from cultures around the world. In small seminars, students read and discuss books that have shaped the ways people think and act, working together to interpret their historical significance, their relation to one another, and their relevance today.</p>
+:::
+
+::: {.course}
+<p class="course-title">"International Security"</p>
+<p class="course-meta">Spring 2014 · Stella Maris College</p>
+<p class="course-desc">A core study area within the M.A. International Studies program at Stella Maris College (Chennai), examining global power dynamics, armed conflicts, strategic defense, and peace architectures.</p>
+:::
+
+::: {.course}
+<p class="course-title">"Research Methods"</p>
+<p class="course-meta">Fall 2013 · Stella Maris College</p>
+<p class="course-desc">A core component of the two-year M.A. in International Studies program, covering both qualitative and quantitative approaches used in political science, comparative methods, and the practical design of research within international relations and political science.</p>
+:::
+:::
+
+::: {.teach-group}
+## Courses Taught as Teaching Assistant
+
+::: {.course}
+<p class="course-title">Foreign Government and Politics</p>
+<p class="course-meta">Spring 2023 · Temple University · with Dr. Alastair Howard</p>
+<p class="course-desc">This course considers the values, institutions, and processes of politics and government in selected developing and developed countries across Europe, Asia, Africa, and Latin America.</p>
+:::
+
+::: {.course}
+<p class="course-title">Foreign Government and Politics</p>
+<p class="course-meta">Fall 2022 · Temple University · with Dr. Adam Ziegfeld</p>
+<p class="course-desc">An introduction to the study of comparative politics — the domestic politics of countries around the world. Rather than being organized around specific countries, the course covers the major concepts, ideas, and theories used in comparative politics, including the formation of states, democratization, authoritarianism, political institutions, identity, and economic development, along with contemporary issues such as democratic backsliding, populism, and income inequality.</p>
+:::
+:::

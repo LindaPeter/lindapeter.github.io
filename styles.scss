@@ -1,0 +1,79 @@
+/*-- scss:defaults --*/
+
+// Token system -----------------------------------------------------
+// ink:      #182430  deep slate navy, primary text
+// paper:    #F5F5F1  cool-neutral paper, background
+// teal:     #1F5D50  primary accent (drawn from headshot wardrobe)
+// marigold: #C97A2B  secondary accent, used sparingly
+// rule:     #DAD8D0  hairline grey for dividers
+
+$ink:      #182430;
+$paper:    #F5F5F1;
+$teal:     #1F5D50;
+$marigold: #C97A2B;
+$rule:     #DAD8D0;
+$card-bg:  #FFFFFF;
+
+$body-bg: $paper;
+$body-color: $ink;
+$link-color: $teal;
+
+$font-family-sans-serif: "Source Sans 3", -apple-system, BlinkMacSystemFont, sans-serif;
+$font-family-monospace: "IBM Plex Mono", monospace;
+$headings-font-family: "Fraunces", Georgia, serif;
+$headings-color: $ink;
+$headings-font-weight: 500;
+
+$navbar-bg: $paper;
+$navbar-fg: $ink;
+$navbar-hl: $teal;
+
+$border-color: $rule;
+
+/*-- scss:rules --*/
+
+body {
+  letter-spacing: 0.1px;
+}
+
+.navbar {
+  border-bottom: 1px solid $rule;
+  .navbar-brand {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: 1.15rem;
+    letter-spacing: 0.2px;
+  }
+  .navbar-nav .nav-link {
+    font-weight: 500;
+    font-size: 0.95rem;
+  }
+}
+
+h1.title {
+  font-weight: 600;
+}
+
+h2 {
+  margin-top: 2.75rem;
+  padding-left: 0.85rem;
+  border-left: 3px solid $teal;
+}
+
+h3 {
+  font-weight: 600;
+  color: $ink;
+}
+
+a {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+.eyebrow {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $marigold;
+}

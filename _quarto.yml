@@ -1,0 +1,45 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Belinda Peter"
+  site-url: "https://belindapeter.github.io"
+  description: "Political Science PhD Candidate, Temple University"
+  navbar:
+    background: "#F5F5F1"
+    pinned: true
+    left:
+      - href: index.qmd
+        text: Home
+      - href: research.qmd
+        text: Research
+      - href: teaching.qmd
+        text: Teaching
+    right:
+      - href: files/Belinda_Peter_CV.pdf
+        text: CV
+      - icon: envelope
+        href: mailto:belinda.peter@gmail.com
+      - icon: linkedin
+        href: https://www.linkedin.com
+  page-footer:
+    left: "© Belinda Peter"
+    right: "Built with Quarto"
+    background: "#F5F5F1"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.scss
+    css: extra.css
+    toc: false
+    page-layout: article
+    grid:
+      body-width: 900px
+    include-in-header:
+      text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,500&family=Source+Sans+3:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
